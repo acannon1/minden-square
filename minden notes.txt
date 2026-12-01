@@ -1,0 +1,23 @@
+10/29/26
+
+redo minden site
+ai receptionist
+how to monetize it (get back about pricing)
+use receptioniststack.com model
+
+
+Need database to track: 
+	vacancies, 
+	date when occupied leases are up, 
+	when to send lease renewals notices,
+Website will show date when units will be available. Which unit is available. What the rent is.
+Banner or section advertising specials (free first month, etc.)
+
+Chatgpt says the vacancy info can come from RentCafe api.
+
+A portal for maintenance requests. It seems this already exists. I am not sure what would make this different.
+
+Using AI agents to do some of this, but I am not sure where
+He was talking about making the process less time intensive for landlords/property managers. Letting AI handle more.
+I am trying to figure out how the AI receptionist can be utilized.
+Call center for residents ... instead of using answering machine

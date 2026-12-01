@@ -4,11 +4,17 @@ const listing = 'https://www.rentcafe.com/apartments/tx/houston/835-recently-ren
 const phone = '713-678-7229';
 const photos = [
  {src:'community.jpg',title:'A neighborhood place to call home',type:'Community'},
+ {src:'entrance.jpg',title:'Welcome to Minden Square',type:'Community'},
  {src:'kitchen.jpg',title:'Room to cook. Space to gather.',type:'Interiors'},
+ {src:'kitchen-2.jpg',title:'Room to cook. Space to gather.',type:'Interiors'},
  {src:'living.jpg',title:'A fresh start, made yours',type:'Interiors'},
  {src:'bedroom.png',title:'Your own quiet corner',type:'Interiors'},
- {src:'entrance.jpg',title:'Welcome to Minden Square',type:'Community'},
+ {src:'bedroom-furnished.png',title:'Your own quiet corner',type:'Interiors'},
+ {src:'bathroom-2.png',title:'Your own quiet corner',type:'Interiors'},
  {src:'houston.jpg',title:'Houston, within reach',type:'Neighborhood'},
+ {src:'hutcheson-park.jpg',title:'Houston, within reach',type:'Neighborhood'},
+ {src:'hutcheson-park-2.jpg',title:'Houston, within reach',type:'Neighborhood'},
+ {src:'hospital.jpg',title:'Houston, within reach',type:'Neighborhood'},
 ];
 const plans=[{name:'The Two Bedroom',beds:'2 bedrooms',baths:'1 bathroom',area:'816',rent:'$1,050',image:'kitchen.jpg',description:'An easygoing layout with space for your everyday routines. Bring your own style to a renovated, unfurnished home.'},{name:'The One Bedroom',beds:'1 bedroom',baths:'1 bathroom',area:null,rent:'Contact leasing',image:'living.jpg',description:'Looking for a smaller space? Ask the leasing team about current one-bedroom options and unit-specific details.'},{name:'The Three Bedroom',beds:'3 bedrooms',baths:'2 bathrooms',area:null,rent:'Contact leasing',image:'bedroom.png',description:'Need another bedroom? Connect with our leasing team to confirm the available layouts, dimensions, and rental rates.'}];
 function Arrow({diagonal=false}:{diagonal?:boolean}) {return <span aria-hidden="true">{diagonal?'↗':'↗'}</span>}
